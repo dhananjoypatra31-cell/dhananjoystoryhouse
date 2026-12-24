@@ -32,6 +32,49 @@ input,textarea{width:100%;padding:11px;border:1px solid #cbdccc;border-radius:9p
 details{border:1px solid var(--line);border-radius:11px;padding:12px 14px;margin:10px 0;background:#fff}details summary{cursor:pointer;font-weight:750;color:#14532d}details p{margin:10px 0 2px;color:#53685a}.quick-actions{display:flex;gap:10px;justify-content:center;flex-wrap:wrap;margin:18px auto}.top-link{position:fixed;right:15px;bottom:16px;z-index:8;background:#103d2b;color:white;text-decoration:none;border:2px solid #d4a017;border-radius:999px;padding:10px 14px;box-shadow:0 5px 18px #102f2640;font-weight:800}footer{text-align:center;background:linear-gradient(120deg,#103d2b,#14532d);color:#fff8e7;padding:26px 14px;border-top:4px solid var(--gold)}
 .search-wrap{margin:0 0 18px}.search-wrap input{background:#fff;border:1px solid #d8dfbd;border-radius:999px;padding:13px 18px;box-shadow:0 3px 12px #164b240d}.section>h2{color:#14532d;border-left:5px solid var(--gold);padding-left:12px}.price{color:#8a5a08}.notice{background:#fff8e7;border-color:#e8cf83}
 @media(max-width:500px){nav{gap:10px}nav a{font-size:12px}.btn{font-size:14px}}
+
+/* Premium colorful bookstore refresh */
+header{position:relative;overflow:hidden;padding:58px 16px 54px;background:radial-gradient(circle at 12% 15%,#f6d97935 0 8%,transparent 9%),radial-gradient(circle at 88% 80%,#ffffff18 0 13%,transparent 14%),linear-gradient(125deg,#082f22 0%,#116b3b 48%,#23864b 100%)}
+header:before,header:after{content:"✦";position:absolute;color:#f8d97855;font-size:54px;pointer-events:none}
+header:before{left:7%;top:18px}header:after{right:8%;bottom:12px}
+header h1{text-shadow:0 3px 14px #06251788;letter-spacing:.3px}
+header p{font-size:16px;letter-spacing:.2px}
+nav{background:linear-gradient(90deg,#092f23,#14532d,#0b3a29);border-bottom:1px solid #d4a017}
+nav a{padding:5px 3px;border-bottom:2px solid transparent;transition:.2s}
+nav a:hover{border-color:#fcd978}
+.hero{max-width:1080px;margin:22px auto 24px;padding:34px 20px;border-radius:24px;color:white;background:radial-gradient(circle at 85% 20%,#ffffff20 0 12%,transparent 13%),linear-gradient(120deg,#164e36,#15803d 58%,#b7791f);box-shadow:0 14px 32px #164b2422;position:relative;overflow:hidden}
+.hero:after{content:"📚";position:absolute;right:7%;bottom:-15px;font-size:100px;opacity:.16;transform:rotate(-12deg)}
+.hero h2{font-size:clamp(25px,5vw,36px);color:#fff8df;text-shadow:0 2px 8px #08351e66}
+.hero p{color:#f0fdf4;max-width:680px;margin:0 auto}
+.hero .btn{position:relative;z-index:1;background:#fff3c4;color:#5b3a08;box-shadow:0 4px 12px #082d1d33}
+.quick-actions{margin:15px auto 18px}
+.section{padding:8px 0}
+.section>h2{font-size:25px;margin-bottom:16px}
+.category-tile{min-height:145px;position:relative;overflow:hidden}
+.category-tile:after{content:"";position:absolute;width:90px;height:90px;border:1px solid #ffffff38;border-radius:50%;right:-25px;bottom:-35px}
+.card{border-color:#e9dfc4;background:linear-gradient(160deg,#fff 0%,#fffdf6 100%)}
+#books .card:nth-child(1){border-top:5px solid #15803d}
+#books .card:nth-child(2){border-top:5px solid #d4a017}
+#books .card:nth-child(3){border-top:5px solid #5287c9}
+.cover{min-height:205px;box-shadow:inset 0 0 0 5px #ffffff20,0 8px 18px #102f2620;position:relative;overflow:hidden}
+.cover:after{content:"✧";position:absolute;right:18px;bottom:2px;font-size:68px;color:#ffffff40}
+.cover.gold:after{content:"♡"}
+.cover.blue:after{content:"✒"}
+.btn{box-shadow:0 4px 10px #123b241a;transition:transform .2s,filter .2s,box-shadow .2s}
+.btn:hover{box-shadow:0 7px 15px #123b2430}
+.panel{box-shadow:0 8px 22px #164b2410}
+#payment .panel{background:radial-gradient(circle at 95% 5%,#f3d46b55 0 10%,transparent 11%),linear-gradient(135deg,#e7f7e9,#fff7df)}
+#order-guide .panel{background:linear-gradient(140deg,#f0f9f1,#fff9e8);border-color:#d9e7c8}
+#new .card{background:linear-gradient(120deg,#effaf1,#fff9e9)}
+#offer .panel{background:radial-gradient(circle at 95% 10%,#f9d97855 0 12%,transparent 13%),linear-gradient(120deg,#fff0d5,#fff9e8)}
+#reviews .card{background:linear-gradient(120deg,#fff5f7,#fffdf5)}
+#contact .card{background:linear-gradient(120deg,#eaf5ff,#f5fff5)}
+#faq .card{background:linear-gradient(140deg,#fffdf5,#f0f8ef)}
+.author-hero{box-shadow:0 15px 34px #0b3a2940}
+.award{box-shadow:0 4px 12px #603d0b12}
+footer{background:radial-gradient(circle at 50% 0%,#2b7a4b,#0a3023 72%)}
+@media(max-width:600px){header{padding:42px 14px}.hero{margin:15px 10px 20px;padding:27px 16px}.hero:after{font-size:75px;right:3%}.section>h2{font-size:22px}.category-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.category-tile{min-height:135px}}
+
 </style>
 </head>
 <body>
@@ -40,7 +83,7 @@ details{border:1px solid var(--line);border-radius:11px;padding:12px 14px;margin
 <a href="#home">হোম</a><a href="#categories">সাহিত্য বিভাগ</a><a href="#books">আমার বই</a><a href="#sample">নমুনা পড়ুন</a><a href="#payment">পেমেন্ট</a><a href="#new">নতুন লেখা</a><a href="#offer">বিশেষ অফার</a><a href="#reviews">পাঠকের মতামত</a><a href="#about">লেখক</a><a href="#contact">যোগাযোগ</a>
 </nav>
 <div class="quick-actions"><button class="btn dark" type="button" onclick="shareSite()">🔗 ওয়েবসাইট শেয়ার করুন</button><a class="btn light" href="#order-guide">🛍️ অর্ডার করার নিয়ম</a></div>
-<div class="hero" id="home"><h2>গল্পের পাতায় অনুভূতির নতুন জগৎ</h2><p>পছন্দের বাংলা বই বেছে নিন। অর্ডার, পেমেন্ট ও বই পাওয়ার জন্য WhatsApp-এ যোগাযোগ করুন।</p></div>
+<div class="hero" id="home"><h2>গল্পের পাতায় অনুভূতির নতুন জগৎ</h2><p>শব্দে শব্দে খুঁজে নিন ভালোবাসা, জীবন আর বাস্তবতার গল্প। আপনার পছন্দের বাংলা বই বেছে নিন আজই।</p><div class="quick-actions"><a class="btn" href="#books">📚 বই দেখুন</a><a class="btn" href="#new">✨ নতুন লেখা</a></div></div>
 <main>
 <section class="section" id="categories">
 <h2>🎨 আমাদের সাহিত্য বিভাগ</h2>
